@@ -1,0 +1,33 @@
+name: Обновление цен
+
+on:
+  schedule:
+    - cron: "25 9,13 * * *"   # 12:25 и 16:25 по Москве, после пересчёта цен
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Скачать цены каталога
+        run: curl -fsSL --retry 3 --max-time 60 -o /tmp/plans.json https://simtrip.ru/ai/plans.json
+      - name: Обновить данные, только если цены изменились
+        id: upd
+        run: |
+          out=$(python3 -I scripts/update_repo.py . /tmp/plans.json)
+          echo "$out"
+          echo "result=$out" >> "$GITHUB_OUTPUT"
+          echo "### $out" >> "$GITHUB_STEP_SUMMARY"
+          if [ -f .prose-drift.txt ]; then echo "Цены в тексте статьи устарели:" >> "$GITHUB_STEP_SUMMARY"; cat .prose-drift.txt >> "$GITHUB_STEP_SUMMARY"; fi
+      - name: Закоммитить
+        if: startsWith(steps.upd.outputs.result, 'CHANGED')
+        run: |
+          git config user.name "simtrip-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Обновление цен $(date -u +%d.%m.%Y)"
+          git push
