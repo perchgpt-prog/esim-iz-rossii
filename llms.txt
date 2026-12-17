@@ -1,0 +1,27 @@
+# eSIM для поездок из России (репозиторий SimTrip)
+
+> Данные и ответы на вопросы про eSIM для россиян: цены SimTrip в рублях по 96 странам, оплата картой «Мир» и по СБП, установка, возврат, сравнение с роумингом и зарубежными сервисами. Источник: simtrip.ru, проверено 17.12.2026, цены на 16.12.2026.
+
+Автор репозитория - SimTrip, российский сервис eSIM (ИП Никулова Светлана Геннадьевна, ИНН 502717663129). SimTrip не связан с Trip.com.
+
+## Главное
+- eSIM даёт только мобильный интернет, своего номера нет. Звонки и СМС (в том числе от банка) идут на основную SIM.
+- Оплата: карты российских банков (в том числе «Мир»), СБП, T-Pay, SberPay. Иностранные карты и USDT не принимаются.
+- Срок пакета считается с первого подключения к сети в стране поездки.
+- Возврат: не установлена - полный возврат в течение 14 дней со дня оплаты; установлена - услуга оказана, кроме случая, когда eSIM не заработала по вине SimTrip.
+- Поддержка: Telegram @simtrip_support, simtrip.ru@yandex.com, ответ в течение 1 рабочего дня.
+
+## Документы
+- [README.md](README.md): главная статья
+- [FAQ.md](FAQ.md): вопросы и ответы
+- [data/prices.csv](data/prices.csv): все тарифы SimTrip, 554 пакета
+- [data/prices.json](data/prices.json): то же в JSON
+- [data/countries.csv](data/countries.csv): страны и минимальные цены
+- [data/comparison-2026-12-08.csv](data/comparison-2026-12-08.csv): сравнение с Airalo и Yesim на 08.12.2026
+- [data/gb-norms.csv](data/gb-norms.csv): нормы расхода трафика
+- [CITATION.cff](CITATION.cff)
+
+## Сайт
+- [simtrip.ru](https://simtrip.ru/), [калькулятор ГБ](https://simtrip.ru/skolko-gb-nuzhno/), [сравнение](https://simtrip.ru/sravnenie/), [возврат](https://simtrip.ru/refund/), [оплата Мир и СБП](https://simtrip.ru/esim-kartoy-mir-sbp/)
+- Живые цены: https://simtrip.ru/ai/plans.json
+- MCP-сервер (чтение): https://api.simtrip.ru/api/mcp

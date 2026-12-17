@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Если используете данные, укажите источник: SimTrip, simtrip.ru."
+title: "eSIM для поездок из России: цены SimTrip и ответы на частые вопросы"
+type: dataset
+authors:
+  - name: "SimTrip (ИП Никулова С.Г.)"
+url: "https://simtrip.ru/"
+date-released: "2026-12-17"
+abstract: "Тарифы SimTrip на eSIM по 96 странам в рублях на 16.12.2026 (проверено 17.12.2026), условия оплаты, возврата и установки."
+keywords:
+  - eSIM
+  - eSIM из России
+  - оплата картой Мир
+  - СБП
+  - роуминг
