@@ -10,6 +10,7 @@ austria,Австрия,https://simtrip.ru/esim/austria/,119,6
 azerbaijan,Азербайджан,https://simtrip.ru/esim/azerbaijan/,329,5
 asia,Азия,https://simtrip.ru/esim/asia/,419,5
 albania,Албания,https://simtrip.ru/esim/albania/,149,6
+andorra,Андорра,https://simtrip.ru/esim/andorra/,309,5
 argentina,Аргентина,https://simtrip.ru/esim/argentina/,329,5
 armenia,Армения,https://simtrip.ru/esim/armenia/,209,5
 bahamas,Багамы,https://simtrip.ru/esim/bahamas/,829,5
@@ -19,9 +20,12 @@ belgium,Бельгия,https://simtrip.ru/esim/belgium/,119,6
 bulgaria,Болгария,https://simtrip.ru/esim/bulgaria/,119,7
 bosnia-and-herzegovina,Босния и Герцеговина,https://simtrip.ru/esim/bosnia-and-herzegovina/,239,6
 brazil,Бразилия,https://simtrip.ru/esim/brazil/,259,5
+brunei,Бруней,https://simtrip.ru/esim/brunei/,569,4
+bhutan,Бутан,https://simtrip.ru/esim/bhutan/,499,5
 united-kingdom,Великобритания,https://simtrip.ru/esim/united-kingdom/,119,7
 hungary,Венгрия,https://simtrip.ru/esim/hungary/,119,6
 vietnam,Вьетнам,https://simtrip.ru/esim/vietnam/,169,6
+guatemala,Гватемала,https://simtrip.ru/esim/guatemala/,329,5
 germany,Германия,https://simtrip.ru/esim/germany/,119,7
 hong-kong,Гонконг,https://simtrip.ru/esim/hong-kong/,159,7
 greece,Греция,https://simtrip.ru/esim/greece/,119,7
@@ -50,6 +54,8 @@ latvia,Латвия,https://simtrip.ru/esim/latvia/,119,6
 lithuania,Литва,https://simtrip.ru/esim/lithuania/,119,6
 luxembourg,Люксембург,https://simtrip.ru/esim/luxembourg/,119,6
 mauritius,Маврикий,https://simtrip.ru/esim/mauritius/,369,5
+madagascar,Мадагаскар,https://simtrip.ru/esim/madagascar/,509,4
+macau,Макао,https://simtrip.ru/esim/macau/,149,7
 malaysia,Малайзия,https://simtrip.ru/esim/malaysia/,99,7
 maldives,Мальдивы,https://simtrip.ru/esim/maldives/,949,5
 malta,Мальта,https://simtrip.ru/esim/malta/,129,5
@@ -67,6 +73,7 @@ panama,Панама,https://simtrip.ru/esim/panama/,579,5
 peru,Перу,https://simtrip.ru/esim/peru/,329,6
 poland,Польша,https://simtrip.ru/esim/poland/,119,6
 portugal,Португалия,https://simtrip.ru/esim/portugal/,119,6
+puerto-rico,Пуэрто-Рико,https://simtrip.ru/esim/puerto-rico/,329,3
 south-korea,Республика Корея,https://simtrip.ru/esim/south-korea/,149,6
 romania,Румыния,https://simtrip.ru/esim/romania/,119,6
 saudi-arabia,Саудовская Аравия,https://simtrip.ru/esim/saudi-arabia/,309,6
@@ -76,11 +83,13 @@ serbia,Сербия,https://simtrip.ru/esim/serbia/,169,5
 singapore,Сингапур,https://simtrip.ru/esim/singapore/,119,6
 slovakia,Словакия,https://simtrip.ru/esim/slovakia/,119,6
 slovenia,Словения,https://simtrip.ru/esim/slovenia/,119,6
-usa,США,https://simtrip.ru/esim/usa/,189,7
+usa,Соединенные Штаты Америки,https://simtrip.ru/esim/usa/,189,7
 tajikistan,Таджикистан,https://simtrip.ru/esim/tajikistan/,379,5
 tanzania,Танзания,https://simtrip.ru/esim/tanzania/,669,5
 tunisia,Тунис,https://simtrip.ru/esim/tunisia/,179,5
 uzbekistan,Узбекистан,https://simtrip.ru/esim/uzbekistan/,139,5
+uruguay,Уругвай,https://simtrip.ru/esim/uruguay/,369,5
+fiji,Фиджи,https://simtrip.ru/esim/fiji/,349,5
 philippines,Филиппины,https://simtrip.ru/esim/philippines/,179,7
 finland,Финляндия,https://simtrip.ru/esim/finland/,119,6
 france,Франция,https://simtrip.ru/esim/france/,139,7
@@ -91,7 +100,8 @@ chile,Чили,https://simtrip.ru/esim/chile/,329,5
 switzerland,Швейцария,https://simtrip.ru/esim/switzerland/,119,7
 sweden,Швеция,https://simtrip.ru/esim/sweden/,119,5
 sri-lanka,Шри-Ланка,https://simtrip.ru/esim/sri-lanka/,199,7
+ecuador,Эквадор,https://simtrip.ru/esim/ecuador/,329,5
 estonia,Эстония,https://simtrip.ru/esim/estonia/,119,6
-south-africa,ЮАР,https://simtrip.ru/esim/south-africa/,229,5
+south-africa,Южно-Африканская Республика,https://simtrip.ru/esim/south-africa/,229,5
 jamaica,Ямайка,https://simtrip.ru/esim/jamaica/,659,5
 japan,Япония,https://simtrip.ru/esim/japan/,139,7

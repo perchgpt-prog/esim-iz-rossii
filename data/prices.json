@@ -404,6 +404,38 @@
    ]
   },
   {
+   "slug": "andorra",
+   "name": "Андорра",
+   "url": "https://simtrip.ru/esim/andorra/",
+   "plans": [
+    {
+     "gb": 1,
+     "days": 7,
+     "price_rub": 309
+    },
+    {
+     "gb": 3,
+     "days": 15,
+     "price_rub": 909
+    },
+    {
+     "gb": 5,
+     "days": 30,
+     "price_rub": 1499
+    },
+    {
+     "gb": 10,
+     "days": 30,
+     "price_rub": 1999
+    },
+    {
+     "gb": 20,
+     "days": 30,
+     "price_rub": 3499
+    }
+   ]
+  },
+  {
    "slug": "argentina",
    "name": "Аргентина",
    "url": "https://simtrip.ru/esim/argentina/",
@@ -712,6 +744,65 @@
    ]
   },
   {
+   "slug": "brunei",
+   "name": "Бруней",
+   "url": "https://simtrip.ru/esim/brunei/",
+   "plans": [
+    {
+     "gb": 1,
+     "days": 7,
+     "price_rub": 569
+    },
+    {
+     "gb": 3,
+     "days": 15,
+     "price_rub": 1599
+    },
+    {
+     "gb": 10,
+     "days": 30,
+     "price_rub": 4749
+    },
+    {
+     "gb": 20,
+     "days": 30,
+     "price_rub": 8799
+    }
+   ]
+  },
+  {
+   "slug": "bhutan",
+   "name": "Бутан",
+   "url": "https://simtrip.ru/esim/bhutan/",
+   "plans": [
+    {
+     "gb": 1,
+     "days": 7,
+     "price_rub": 499
+    },
+    {
+     "gb": 3,
+     "days": 15,
+     "price_rub": 1249
+    },
+    {
+     "gb": 5,
+     "days": 30,
+     "price_rub": 1949
+    },
+    {
+     "gb": 10,
+     "days": 30,
+     "price_rub": 3299
+    },
+    {
+     "gb": 20,
+     "days": 30,
+     "price_rub": 6199
+    }
+   ]
+  },
+  {
    "slug": "united-kingdom",
    "name": "Великобритания",
    "url": "https://simtrip.ru/esim/united-kingdom/",
@@ -824,6 +915,38 @@
      "gb": 50,
      "days": 180,
      "price_rub": 8949
+    }
+   ]
+  },
+  {
+   "slug": "guatemala",
+   "name": "Гватемала",
+   "url": "https://simtrip.ru/esim/guatemala/",
+   "plans": [
+    {
+     "gb": 1,
+     "days": 7,
+     "price_rub": 329
+    },
+    {
+     "gb": 3,
+     "days": 15,
+     "price_rub": 759
+    },
+    {
+     "gb": 5,
+     "days": 30,
+     "price_rub": 1249
+    },
+    {
+     "gb": 10,
+     "days": 30,
+     "price_rub": 2199
+    },
+    {
+     "gb": 20,
+     "days": 30,
+     "price_rub": 4149
     }
    ]
   },
@@ -1834,6 +1957,75 @@
    ]
   },
   {
+   "slug": "madagascar",
+   "name": "Мадагаскар",
+   "url": "https://simtrip.ru/esim/madagascar/",
+   "plans": [
+    {
+     "gb": 1,
+     "days": 7,
+     "price_rub": 509
+    },
+    {
+     "gb": 3,
+     "days": 15,
+     "price_rub": 1299
+    },
+    {
+     "gb": 5,
+     "days": 30,
+     "price_rub": 2049
+    },
+    {
+     "gb": 10,
+     "days": 30,
+     "price_rub": 3449
+    }
+   ]
+  },
+  {
+   "slug": "macau",
+   "name": "Макао",
+   "url": "https://simtrip.ru/esim/macau/",
+   "plans": [
+    {
+     "gb": 1,
+     "days": 7,
+     "price_rub": 149
+    },
+    {
+     "gb": 3,
+     "days": 15,
+     "price_rub": 409
+    },
+    {
+     "gb": 5,
+     "days": 30,
+     "price_rub": 639
+    },
+    {
+     "gb": 10,
+     "days": 30,
+     "price_rub": 1149
+    },
+    {
+     "gb": 20,
+     "days": 30,
+     "price_rub": 2099
+    },
+    {
+     "gb": 50,
+     "days": 30,
+     "price_rub": 4949
+    },
+    {
+     "gb": 50,
+     "days": 180,
+     "price_rub": 6199
+    }
+   ]
+  },
+  {
    "slug": "malaysia",
    "name": "Малайзия",
    "url": "https://simtrip.ru/esim/malaysia/",
@@ -2443,6 +2635,28 @@
    ]
   },
   {
+   "slug": "puerto-rico",
+   "name": "Пуэрто-Рико",
+   "url": "https://simtrip.ru/esim/puerto-rico/",
+   "plans": [
+    {
+     "gb": 1,
+     "days": 7,
+     "price_rub": 329
+    },
+    {
+     "gb": 3,
+     "days": 15,
+     "price_rub": 809
+    },
+    {
+     "gb": 5,
+     "days": 30,
+     "price_rub": 1199
+    }
+   ]
+  },
+  {
    "slug": "south-korea",
    "name": "Республика Корея",
    "url": "https://simtrip.ru/esim/south-korea/",
@@ -2762,7 +2976,7 @@
   },
   {
    "slug": "usa",
-   "name": "США",
+   "name": "Соединенные Штаты Америки",
    "url": "https://simtrip.ru/esim/usa/",
    "plans": [
     {
@@ -2927,6 +3141,70 @@
      "gb": 20,
      "days": 30,
      "price_rub": 1999
+    }
+   ]
+  },
+  {
+   "slug": "uruguay",
+   "name": "Уругвай",
+   "url": "https://simtrip.ru/esim/uruguay/",
+   "plans": [
+    {
+     "gb": 1,
+     "days": 7,
+     "price_rub": 369
+    },
+    {
+     "gb": 3,
+     "days": 15,
+     "price_rub": 1049
+    },
+    {
+     "gb": 5,
+     "days": 30,
+     "price_rub": 1649
+    },
+    {
+     "gb": 10,
+     "days": 30,
+     "price_rub": 2699
+    },
+    {
+     "gb": 20,
+     "days": 30,
+     "price_rub": 4649
+    }
+   ]
+  },
+  {
+   "slug": "fiji",
+   "name": "Фиджи",
+   "url": "https://simtrip.ru/esim/fiji/",
+   "plans": [
+    {
+     "gb": 1,
+     "days": 7,
+     "price_rub": 349
+    },
+    {
+     "gb": 3,
+     "days": 15,
+     "price_rub": 909
+    },
+    {
+     "gb": 5,
+     "days": 30,
+     "price_rub": 1499
+    },
+    {
+     "gb": 10,
+     "days": 30,
+     "price_rub": 2699
+    },
+    {
+     "gb": 20,
+     "days": 30,
+     "price_rub": 4949
     }
    ]
   },
@@ -3306,6 +3584,38 @@
    ]
   },
   {
+   "slug": "ecuador",
+   "name": "Эквадор",
+   "url": "https://simtrip.ru/esim/ecuador/",
+   "plans": [
+    {
+     "gb": 1,
+     "days": 7,
+     "price_rub": 329
+    },
+    {
+     "gb": 3,
+     "days": 15,
+     "price_rub": 789
+    },
+    {
+     "gb": 5,
+     "days": 30,
+     "price_rub": 1299
+    },
+    {
+     "gb": 10,
+     "days": 30,
+     "price_rub": 2299
+    },
+    {
+     "gb": 20,
+     "days": 30,
+     "price_rub": 4199
+    }
+   ]
+  },
+  {
    "slug": "estonia",
    "name": "Эстония",
    "url": "https://simtrip.ru/esim/estonia/",
@@ -3344,7 +3654,7 @@
   },
   {
    "slug": "south-africa",
-   "name": "ЮАР",
+   "name": "Южно-Африканская Республика",
    "url": "https://simtrip.ru/esim/south-africa/",
    "plans": [
     {
