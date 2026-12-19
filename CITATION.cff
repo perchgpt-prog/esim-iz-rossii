@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: "SimTrip (ИП Никулова С.Г.)"
 url: "https://simtrip.ru/"
-date-released: "2026-12-17"
+date-released: "2026-12-19"
 abstract: "Тарифы SimTrip на eSIM по 96 странам в рублях на 16.12.2026 (проверено 17.12.2026), условия оплаты, возврата и установки."
 keywords:
   - eSIM

@@ -2,8 +2,8 @@
  "source": "https://simtrip.ru/ai/plans.json",
  "site": "https://simtrip.ru",
  "currency": "RUB",
- "prices_updated": "2026-12-16",
- "checked": "2026-12-17",
+ "prices_updated": "2026-12-19",
+ "checked": "2026-12-19",
  "note": "Только продажные цены SimTrip в рублях за весь пакет, без абонплаты. Только мобильный интернет, номера и СМС нет. Цены меняются: актуальные смотрите на simtrip.ru.",
  "countries": [
   {
@@ -1164,16 +1164,6 @@
      "gb": 5,
      "days": 30,
      "price_rub": 719
-    },
-    {
-     "gb": 50,
-     "days": 30,
-     "price_rub": 6299
-    },
-    {
-     "gb": 50,
-     "days": 180,
-     "price_rub": 6449
     }
    ]
   },
@@ -2021,7 +2011,7 @@
     {
      "gb": 50,
      "days": 180,
-     "price_rub": 6199
+     "price_rub": 6249
     }
    ]
   },
