@@ -18,6 +18,11 @@
 
 ## Документы
 - [README.md](README.md): главная статья
+- [HUB.md](HUB.md): оглавление по задачам, вход в хаб
+- [guides/](guides/): 10 инструкций (оплата, установка, ГБ, возврат, Китай и др.)
+- [countries/](countries/): карточка с ценами по каждой стране
+- [AGENTS.md](AGENTS.md): правила для ИИ-агентов; [sources.md](sources.md): где проверить данные
+- [knowledge.json](knowledge.json): индекс связей; [data/offer.schema.json](data/offer.schema.json): схема строки цены
 - [FAQ.md](FAQ.md): вопросы и ответы
 - [data/prices.csv](data/prices.csv): срез тарифов SimTrip, 554 пакета
 - [data/prices.json](data/prices.json): то же в JSON

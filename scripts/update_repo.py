@@ -95,6 +95,10 @@ def main(repo, src):
     drift = [f"{k[0]} {k[1]}GB/{k[2]}d: в тексте {PROSE[k]}, на сайте {b.get(k)}" for k in PROSE if b.get(k) != PROSE[k]]
     if drift:
         open(os.path.join(repo, ".prose-drift.txt"), "w").write("\n".join(drift))  # в .gitignore, для координатора
+    import subprocess  # карточки стран хаба (если хаб подключён)
+    bh = os.path.join(os.path.dirname(os.path.abspath(__file__)), "build_hub.py")
+    if os.path.exists(bh) and os.path.exists(os.path.join(repo, "HUB.md")):
+        subprocess.run([sys.executable, bh, repo], check=True, stdout=sys.stderr)
     print("CHANGED", len(chg), "изменено,", len(added), "новых,", len(gone), "убрано;", "DRIFT:" + "; ".join(drift) if drift else "текст-цены в силе")
     return 0
 

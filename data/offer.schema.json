@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SimTrip eSIM offer",
+  "type": "object",
+  "required": [
+    "country_slug",
+    "country",
+    "gb",
+    "days",
+    "price_rub",
+    "url",
+    "checked"
+  ],
+  "properties": {
+    "country_slug": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "gb": {
+      "type": "number"
+    },
+    "days": {
+      "type": "integer"
+    },
+    "price_rub": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "checked": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}
